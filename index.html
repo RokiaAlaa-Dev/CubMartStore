@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="png" href="image/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+
+    <title>CubMart</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark  ">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">CubMart</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbar_toggler_content">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+
+                <div class="collapse navbar-collapse" id="navbar_toggler_content">
+                    <ul class="navbar-nav ms-auto mb-2">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#spotlights">Spotlights</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Buy Now
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#shop">Shop</a></li>
+                                <li><a class="dropdown-item" href="#reviews">Reviews</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#support">Support </a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero_section">
+        <div class="informations">
+            <h1>Everything You Need , <br> All in One Place </h1>
+            <p> Discover top-quality products at unbeatable prices. <br>
+                Fast delivery. Easy returns. 100% secure shopping</p>
+            <a href="#shop">
+                <button class="cta-btn">Buy Now</button>
+            </a>
+
+
+
+        </div>
+
+
+
+
+    </div>
+
+    <main>
+        <div class="features" id="features">
+            <h2><em>Why Shop With Us ?</em></h2>
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card">
+                        <img src="image/verified.png" alt="secure" class="card-img-top">
+                        <p>Secure Payments</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card">
+                        <img src="image/express-delivery.png" alt="fast" class="card-img-top">
+                        <p>Fast Delivery</p>
+
+
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card">
+                        <img src="image/return.png" alt="Easy Returns" class="card-img-top">
+                        <p>Easy Returns</p>
+
+
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card">
+                        <img src="image/customer-support.png" alt="Customer Support" class="card-img-top">
+                        <p>Customer Support</p>
+
+
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+        <div id="shop" class="shop">
+            <h2>Shop by Categories</h2>
+
+            <div class="filters">
+                <a href="#phones">Phones</a>
+                <a href="#laptops">Laptops</a>
+                <a href="#fashion">Fashion</a>
+            </div>
+
+            <div class="products">
+
+
+                <!-- PHONES -->
+                <div class="product phones" id="phones">
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/iphone17pro.png" class="card-img" alt="iphone 17 pro">
+                        <div class="card-body">
+                            <span class="status bg-danger text-white">Sale</span>
+                            <h5 class="card-title">iphone 17 pro</h5>
+                            <p class="card-text">A17 Pro Chip & Triple Camera</p>
+                            <a href="#spot1" class="btn btn-primary mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/Xiaomi 14 Ultra.png" class="card-img" alt="Xiaomi 14 Ultra">
+                        <div class="card-body">
+                            <span class="status text-white"> New</span>
+                            <h5 class="card-title">Xiaomi 14 Ultra</h5>
+                            <p class="card-text">Ultra AI Performance & Leica Pro-Grade Camera</p>
+                            <a href="#spot3" class="btn btn-primary  mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/Samsung Galaxy S24 Ultra.png" class="card-img" alt="Samsung Galaxy S24 Ultra">
+                        <div class="card-body">
+                            <span class="status bg-danger text-white">Sale</span>
+                            <h5 class="card-title">Samsung Galaxy S24 Ultra</h5>
+                            <p class="card-text">Ultra Performance Chip & Pro-Grade Quad Camera</p>
+                            <a href="#spot2" class="btn btn-primary  mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- LAPTOPS -->
+                <div class="product laptops" id="laptops">
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/MacBook Pro 14(M3 Max).png" class="card-img" alt="MacBook Pro 14(M3 Max)">
+                        <div class="card-body">
+                            <span class="status bg-danger text-white">Sale</span>
+                            <h5 class="card-title">MacBook Pro 14(M3 Max)</h5>
+                            <p class="card-text">M3 Max Chip & Pro Performance</p>
+                            <a href="#spot6" class="btn btn-primary  mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/laptop.png" class="card-img" alt="Lenovo LOQ 15">
+                        <div class="card-body">
+                            <span class="status text-white"> New</span>
+                            <h5 class="card-title">Lenovo LOQ 15</h5>
+                            <p class="card-text">Intel Core i7 / Ryzen 7 & RTX 4060 Graphics</p>
+                            <a href="#spot4" class="btn btn-primary   mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/ASUS ROG Zephyrus G14.png" class="card-img" alt="ASUS ROG Zephyrus G14">
+                        <div class="card-body">
+                            <span class="status text-white"> New</span>
+                            <h5 class="card-title">ASUS ROG Zephyrus G14</h5>
+                            <p class="card-text">Ryzen 9 & RTX 4070 Gaming Performance</p>
+                            <a href="#spot5" class="btn btn-primary   mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- FASHION -->
+                <div class="product fashion" id="fashion">
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/Hoodie.png" class="card-img" alt="Hoodie">
+                        <div class="card-body">
+                            <span class="status bg-danger text-white">Sale</span>
+                            <h5 class="card-title">Black Hoodie</h5>
+                            <p class="card-text">Comfortable and stylish black hoodie.</p>
+                            <a href="#spot7" class="btn btn-primary  mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/classic_polo_shirt.png" class="card-img" alt="classic_polo_shirt">
+                        <div class="card-body">
+                            <span class="status bg-danger text-white">Sale</span>
+                            <h5 class="card-title">Classic Polo Shirt</h5>
+                            <p class="card-text">Timeless and comfortable classic polo shirt.</p>
+                            <a href="#spot8" class="btn btn-primary  mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                    <div class="card" style="width: 18rem;">
+                        <img src="image/classic_teddy_jacket.png" class="card-img" alt="classic_teddy_jacket">
+                        <div class="card-body">
+                            <h5 class="card-title">Classic Teddy Jacket</h5>
+                            <p class="card-text">Warm and cozy teddy jacket.</p>
+                            <a href="#spot9" class="btn btn-primary  mt-auto">Spotlight</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="spotlights" id="spotlights">
+            <h2>Product Spotlight</h2>
+            <div id="spot1" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/iphone17pro.png" class="img-fluid " alt="iPhone 17 Pro Spotlight">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">iPhone 17 Pro</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(1632)</span></p>
+                            <p class="mb-4 text-muted text-start">
+
+                                Experience the future of mobile technology. Powered by the groundbreaking A17 Pro
+                                Chip,
+                                featuring a 48MP Triple Camera system, and enclosed in a sleek, aerospace-grade
+                                titanium
+                                design
+                                with unmatched battery performance.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start ">
+                                <li>✔️ Super Retina XDR display with ProMotion</li>
+                                <li>✔️ Action button customizable shortcuts</li>
+                                <li>✔️ Next-generation portrait features</li>
+                            </ul>
+                            <h2 class="text-success">$1199 <span
+                                    class=" text-muted fs-6 text-decoration-line-through">1500</span></h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot2" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/Samsung Galaxy S24 Ultra.png" class="img-fluid "
+                                alt="Samsung Galaxy S24 Ultra">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">Samsung Galaxy S24 Ultra</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(2500)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Welcome to the era of mobile AI. Supercharged by the Snapdragon 8 Gen 3 for Galaxy,
+                                boasting
+                                an epic 200MP Quad Camera with Quad Telephoto system, and fortified in a premium
+                                titanium
+                                frame with the integrated S Pen .
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Immersive Dynamic AMOLED 2X flat display</li>
+                                <li>✔️ Galaxy AI built-in smart tools</li>
+                                <li>✔️ Unprecedented 100x Space Zoom clarity</li>
+                            </ul>
+                            <h2 class="text-success">$1299 <span
+                                    class=" text-muted fs-6 text-decoration-line-through">1400</span></h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot3" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/Xiaomi 14 Ultra.png" class="img-fluid " alt="Xiaomi 14 Ultra">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">Xiaomi 14 Ultra</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(1000)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Capture legendary moments with studio precision. Co-engineered with Leica, featuring
+                                a
+                                massive 1-inch main sensor with a variable aperture, powered by Snapdragon 8 Gen 3,
+                                and
+                                wrapped in a robust Xiaomi Shield Glass.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Quad-camera system with master portrait styles</li>
+                                <li>✔️ 120W HyperCharge wired and 80W wireless charging</li>
+                                <li>✔️ WQHD+ dynamic 120Hz AMOLED display</li>
+                            </ul>
+                            <h2 class="text-success">$1299</h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot4" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/laptop.png" class="img-fluid " alt="Lenovo LOQ 15">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">Lenovo LOQ 15</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(2000)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Gear up for elite gaming and seamless multitasking. Driven by powerful Intel Core
+                                processors
+                                and NVIDIA GeForce RTX graphics, packed into a rugged chassis featuring Lenovo's
+                                signature
+                                hyperchamber thermal design for peak performance under pressure.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Crisp 15.6" high-refresh-rate gaming display</li>
+                                <li>✔️ AI Engine+ with LA1 AI chip for automated tuning</li>
+                                <li>✔️ Ergonomic keyboard with vibrant backlighting</li>
+                            </ul>
+                            <h2 class="text-success">$799</h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot5" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/ASUS ROG Zephyrus G14.png" class="img-fluid " alt="ASUS ROG Zephyrus G14">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">ASUS ROG Zephyrus G14</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(1600)</span></p>
+
+                            <p class="mb-4 text-muted text-start">
+                                Experience ultimate portability without sacrificing raw power. Equipped with the
+                                latest AMD
+                                Ryzen 9 processor and stunning NVIDIA RTX graphics, all enclosed in an incredibly
+                                thin,
+                                premium CNC-machined aluminum body.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Breathtaking ROG Nebula OLED display</li>
+                                <li>✔️ Ultra-smooth 120Hz refresh rate</li>
+                                <li>✔️ Intelligent cooling with liquid metal technology</li>
+                            </ul>
+                            <h2 class="text-success">$1599</h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot6" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/MacBook Pro 14(M3 Max).png" class="img-fluid " alt="MacBook Pro 14(M3 Max)">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">MacBook Pro 14(M3 Max)</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(2000)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Unleash mind-blowing performance for extreme workflows. Powered by the monumental M3
+                                Max
+                                chip, featuring an incredibly advanced GPU architecture, and boasting the longest
+                                battery
+                                life ever in a Mac wrapped in a stunning Space Black finish.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Radiant Liquid Retina XDR display</li>
+                                <li>✔️ Pro studio-quality mic and six-speaker array</li>
+                                <li>✔️ Up to 22 hours of continuous battery life</li>
+                            </ul>
+                            <h2 class="text-success">$3199 <span
+                                    class=" text-muted fs-6 text-decoration-line-through">3300</span></h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot7" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/Hoodie.png" class="img-fluid " alt="Black Hoodie">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">Black Hoodie</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(500)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Stay comfortable and stylish with this premium black hoodie. Made from soft,
+                                breathable fabric, it offers a modern fit that's perfect for everyday wear. Whether
+                                you're going out with friends, relaxing at home, or layering up on cooler days, this
+                                hoodie combines comfort, warmth, and a timeless design.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Soft and breathable premium fabric.</li>
+                                <li>✔️ Adjustable hood with durable drawstrings.</li>
+                                <li>✔️ Spacious front kangaroo pocket for added convenience.</li>
+                            </ul>
+                            <h2 class="text-success">$500 <span
+                                    class=" text-muted fs-6 text-decoration-line-through">600</span></h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot8" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/classic_polo_shirt.png" class="img-fluid " alt="classic_polo_shirt">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">Classic Polo Shirt</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(600)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Upgrade your everyday wardrobe with this classic polo shirt, designed for both
+                                comfort and style. Crafted from soft, breathable cotton-blend fabric, it features a
+                                modern fit and a timeless design, making it perfect for casual outings, work, or
+                                weekend wear.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Soft and breathable cotton-blend fabric.</li>
+                                <li>✔️ Classic collar with a three-button placket.</li>
+                                <li>✔️ Comfortable fit suitable for all-day wear.</li>
+                            </ul>
+                            <h2 class="text-success">$600 <span
+                                    class=" text-muted fs-6 text-decoration-line-through">700</span></h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div id="spot9" class="spot">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-12 col-md-6 text-center ">
+                            <img src="image/classic_teddy_jacket.png" class="img-fluid " alt="Classic Teddy Jacket">
+                        </div>
+
+                        <div class="col-12 col-md-6">
+                            <h2 class="display-5 fw-bold mb-3">Classic Teddy Jacket</h2>
+                            <p>⭐⭐⭐⭐⭐ <span class="text-muted">Reviews(800)</span></p>
+                            <p class="mb-4 text-muted text-start">
+                                Stay warm and stylish with this classic teddy jacket, made from ultra-soft fleece
+                                for exceptional comfort. Its cozy texture and modern design make it the perfect
+                                choice for chilly days, whether you're heading outdoors or enjoying a casual day
+                                out.
+                            </p>
+
+                            <ul class="list-unstyled mb-4 text-start">
+                                <li>✔️ Ultra-soft teddy fleece for maximum warmth.</li>
+                                <li>✔️ Full-zip front for easy wear.</li>
+                                <li>✔️ Side pockets to keep your hands warm and store essentials.</li>
+                            </ul>
+                            <h2 class="text-success">$450</h2>
+
+                            <a href="#checkout" class="btn btn-success">Buy Now</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="Checkout" id="checkout">
+            <h2 class="text-success text-center">Checkout</h2>
+
+            <form class="checkoutForm shadow rounded bg-light">
+
+                <div class="mb-3">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" class="form-control" placeholder="Enter your email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" placeholder="Enter your phone number" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Address</label>
+                    <input type="text" class="form-control" placeholder="Enter your address" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Payment Method</label>
+
+                    <select class="form-select" required>
+                        <option selected disabled>Choose payment method</option>
+                        <option value="card">Credit Card</option>
+                        <option value="cash">Cash on Delivery</option>
+                        <option value="paypal">PayPal</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">
+                    Confirm Order
+                </button>
+
+            </form>
+
+        </div>
+
+
+
+    </main>
+    <section class="end">
+        <h2 class="text-center">Customer Experience</h2>
+        <div class="reviews" id="reviews">
+            <div class="card">
+                <p>⭐⭐⭐⭐⭐ </p>
+                <p>"Product quality exceeded my expectations."</p>
+                <p><em>Sara Mohamed</em></p>
+            </div>
+            <div class="card">
+                <p>⭐⭐⭐⭐⭐ </p>
+                <p>"Amazing service and super fast delivery. Highly recommended!"</p>
+                <p><em>Ahmed Ali</em></p>
+            </div>
+            <div class="card">
+                <p>⭐⭐⭐⭐⭐ </p>
+                <p>"Great experience, smooth checkout and support."</p>
+                <p><em>Omar Khaled</em></p>
+            </div>
+
+        </div>
+        <div class="container-fluid">
+
+            <div class="row g-4">
+
+                <div class="col-md-6" id="support">
+
+                    <h3>Support</h3>
+
+                    <form class="formSupport rounded bg-light">
+                        <div class="mb-3">
+                            <label class="form-label">Email address</label>
+                            <input type="email" class="form-control" placeholder="name@example.com">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Describe Your Problem</label>
+                            <textarea class="form-control" rows="4"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100">
+                            submit
+                        </button>
+                    </form>
+
+
+                </div>
+
+
+                <article class="col-md-6 rounded bg-light">
+                    <h3 class="mb-3">About Our Store</h3>
+
+                    <p>
+                        We are committed to providing high-quality products, fast delivery,
+                        and excellent customer support. Our mission is to ensure the best
+                        shopping experience for every customer.
+                    </p>
+
+                    <p>
+                        Thousands of customers trust our store for reliability and quality.
+                    </p>
+                    <hr>
+
+                    <section class="newsletter">
+                        <h2>Subscribe to Our Newsletter</h2>
+                        <p class="text-muted">Get the latest offers and product updates.</p>
+
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Email address</label>
+                                <input type="email" class="form-control" placeholder="name@example.com">
+                            </div>
+                            <button type="submit" class="btn btn-success m-2">
+                                submit
+                            </button>
+                        </form>
+                    </section>
+
+                </article>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="text-light pt-5 pb-4 mt-auto">
+
+        <div class="container-fluid">
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <h5 class="mb-3">About Us</h5>
+                    <p class="text-start">
+                        We provide high-quality products, fast delivery,
+                        and excellent customer service.
+                    </p>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="#shop" class="text-light text-decoration-none">Products</a></li>
+                        <li><a href="#spotlights" class="text-light text-decoration-none">Spotlight</a></li>
+                        <li><a href="#support" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5 class="mb-3 ">Customer Service</h5>
+                    <ul class="list-unstyled ">
+                        <li><a href="#features" class="text-light text-decoration-none">Secure Payments</a></li>
+                        <li><a href="#features" class="text-light text-decoration-none">Fast Delivery</a></li>
+                        <li><a href="#features" class="text-light text-decoration-none">Easy Returns</a></li>
+                        <li><a href="#features" class="text-light text-decoration-none">customer Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h5 class="mb-3 ">Contact</h5>
+                    <p>Email: support@cubmart.com</p>
+                    <p>Phone: +20 100 000 0000</p>
+                    <p>Location: Egypt</p>
+                </div>
+
+            </div>
+            <hr class="mt-4">
+
+            <div class="text-center">
+                <p class="mb-0">© 2026 CubMart. All rights reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
